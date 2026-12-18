@@ -3,14 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#55235f">
+<meta name="theme-color" content="#4d075d">
 <meta name="robots" content="index,follow">
 <meta name="referrer" content="no-referrer">
-<title>桃花神數 / 隆鈺命理超市開運館</title>
-<meta property="og:title" content="桃花神數 / 隆鈺命理超市開運館">
-<meta property="og:description" content="隆鈺命理超市開運館・桃花神數獨立命理服務">
-<meta name="twitter:title" content="桃花神數 / 隆鈺命理超市開運館">
+<title>桃花神數｜獨立服務（原版）</title>
+<style id="original-theme-v3">
+@import url('https://jacky95188888.github.io/n7k2-jl9x/./master-quality-20260916.css?v=scenic-motifs-20260916');
 
+:root{
+  --jl-purple:#681184;
+  --jl-purple-2:#9829bd;
+  --jl-purple-3:#c96ee8;
+  --jl-lilac:#f3d9ff;
+  --jl-blush:#fff7ff;
+  --jl-gold:#d8ad4d;
+  --jl-gold-soft:#f4d985;
+  --jl-ink:#4d165d;
+  --jl-muted:#756378;
+  --jl-line:rgba(173,84,201,.42);
+  --jl-shadow:0 12px 32px rgba(94,18,121,.13);
+}
+
+.jl-page{
+  min-height:100%;
+  background:
+    radial-gradient(circle at 50% -8%,rgba(255,255,255,.98),transparent 36%),
+    radial-gradient(circle at 8% 34%,rgba(212,116,243,.20),transparent 26%),
+    linear-gradient(180deg,#fff9ff 0%,#f7e4ff 55%,#ecd0fa 100%);
+  color:#3e3142;
+}
+
+.jl-page::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.28;
+  background-image:radial-gradient(rgba(121,30,151,.24) .55px,transparent .55px);
+  background-size:8px 8px;
+}
+
+.jl-page .wrap{max-width:620px}
+
+.jl-page .back{
+  display:inline-flex;
+  align-items:center;
+  min-height:40px;
+  margin-top:14px;
+  padding:7px 14px;
+  border:1px solid var(--jl-line);
+  border-radius:999px;
+  background:rgba(255,255,255,.78);
+  color:var(--jl-purple);
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(92,14,119,.08);
+}
+
+.jl-page header:not(.jlf-header){
+  margin:14px 0 22px;
+  padding:25px 18px 23px;
+  border:1px solid var(--jl-line);
+  border-radius:22px;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(244,217,133,.22),transparent 24%),
+    linear-gradient(135deg,rgba(255,255,255,.94),rgba(239,204,255,.92));
+  box-shadow:var(--jl-shadow);
+}
+
+.jl-page .eyebrow{color:var(--jl-purple-2)}
+.jl-page h1{color:var(--jl-purple);text-shadow:0 2px 12px rgba(105,19,134,.10)}
+.jl-page .sub{color:var(--jl-muted)}
+.jl-page .rule,.jl-page .orn{background:linear-gradient(90deg,transparent,var(--jl-gold),transparent)}
+
+.jl-page .card{
+  border:1px solid var(--jl-line);
+  border-radius:18px;
+  background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(255,248,255,.94));
+  box-shadow:var(--jl-shadow);
+}
+
+.jl-page .card h2,.jl-page h2{color:var(--jl-purple)}
+.jl-page h2::after{background:linear-gradient(90deg,transparent,var(--jl-gold),transparent)}
+.jl-page label,.jl-page .hint,.jl-page .fieldnote,.jl-page .note{color:var(--jl-muted)}
+
+.jl-page input,.jl-page select{
+  border-color:rgba(164,88,190,.42);
+  border-radius:10px;
+  background:#fff;
+}
+
+.jl-page input:focus,.jl-page select:focus{
+  border-color:var(--jl-purple-2);
+  box-shadow:0 0 0 3px rgba(160,50,196,.14);
+}
+
+.jl-page .btn,.jl-page .go,.jl-page .pick button{
+  border-radius:999px;
+  background:linear-gradient(135deg,var(--jl-purple),var(--jl-purple-2));
+  color:#fff;
+  box-shadow:0 7px 17px rgba(95,15,124,.20);
+}
+
+.jl-page .modes button,.jl-page .quick button{
+  border-color:var(--jl-line);
+  border-radius:10px;
+  background:rgba(255,255,255,.74);
+  color:var(--jl-purple);
+}
+
+.jl-page .modes button[aria-pressed=true]{
+  border-color:var(--jl-purple);
+  background:linear-gradient(135deg,var(--jl-purple),var(--jl-purple-2));
+  color:#fff;
+}
+
+.jl-page table{background:#fff}
+.jl-page th{background:#f1d9fb;color:var(--jl-purple)}
+.jl-page th,.jl-page td{border-color:rgba(174,111,193,.30)}
+
+.jl-page .yj>div,.jl-page .pos div,.jl-page .hrs div{
+  border-color:rgba(174,111,193,.30);
+  background:#fffaff;
+}
+
+.jl-page footer:not(.jlf-footer){
+  margin-top:28px;
+  padding:24px 14px 18px;
+  border:0;
+  border-radius:20px 20px 0 0;
+  background:linear-gradient(135deg,#30043e,#68117f 55%,#3a0549);
+  color:#e9d5ef;
+}
+
+@media(max-width:430px){
+  .jl-page .wrap{padding-left:14px;padding-right:14px}
+  .jl-page header:not(.jlf-header){padding:21px 14px}
+  .jl-page .card{padding:18px 15px}
+}
+
+</style>
 <style>
 :root{--purple:#651078;--purple2:#a726c1;--purple3:#390442;--gold:#d4aa39;--gold2:#f4dc85;--paper:#fff8ff;--ink:#3d2443;--dim:#806d84;--line:#dfbfe5;--ser:"Noto Serif TC","Songti TC",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -19,7 +151,7 @@ body{margin:0;padding:0 0 max(42px,env(safe-area-inset-bottom));color:var(--ink)
 body:before{content:"";position:fixed;inset:0;z-index:-1;opacity:.28;background-image:radial-gradient(#8e329d 1px,transparent 1px);background-size:18px 18px;mask-image:linear-gradient(#0005,transparent 75%)}
 .wrap{width:min(100%,620px);margin:auto;padding:0 18px}
 .back{display:inline-flex;align-items:center;gap:7px;margin:17px 0 12px;padding:8px 15px;border:1px solid #d5ad3e;border-radius:999px;color:#f7df8b;background:linear-gradient(135deg,#4a0759,#9220aa);box-shadow:0 6px 16px #55106635;text-decoration:none;font:800 12px var(--ser);letter-spacing:.08em}
-.hero{position:relative;overflow:hidden;min-height:270px;display:grid;grid-template-columns:1fr 150px;align-items:center;padding:30px 24px;border:1px solid #dfb652;border-radius:25px;color:#f3deef;background:radial-gradient(circle at 82% 24%,#e258ef55 0,transparent 24%),linear-gradient(103deg,#280231eF 0 44%,#6d0b7dda 70%,#300238ef),linear-gradient(120deg,#632a82,#e4b8ed) 62% 48%/cover no-repeat;box-shadow:0 18px 38px #3c064b36,inset 0 1px #ffffff35}
+.hero{position:relative;overflow:hidden;min-height:270px;display:grid;grid-template-columns:1fr 150px;align-items:center;padding:30px 24px;border:1px solid #dfb652;border-radius:25px;color:#f3deef;background:radial-gradient(circle at 82% 24%,#e258ef55 0,transparent 24%),linear-gradient(103deg,#280231eF 0 44%,#6d0b7dda 70%,#300238ef),url("https://jacky95188888.github.io/n7k2-jl9x/hero-bg-v3.webp") 62% 48%/cover no-repeat;box-shadow:0 18px 38px #3c064b36,inset 0 1px #ffffff35}
 .hero:before{content:"";position:absolute;inset:9px;border:1px solid #e9ca6d55;border-radius:18px;pointer-events:none}.hero:after{content:"";position:absolute;right:-65px;top:-65px;width:220px;height:220px;border:1px solid #f2da7a55;border-radius:50%;box-shadow:0 0 0 18px #f5dd7b0e,0 0 0 42px #f5dd7b08}
 .hero-copy{position:relative;z-index:2}.eyebrow{margin:0;color:#f1d77b;font:800 10px var(--sans);letter-spacing:.22em}.hero h1{margin:7px 0 5px;color:#fff;font:900 37px/1.15 var(--ser);letter-spacing:.16em;text-shadow:0 3px 18px #17011d}.hero h1 small{display:block;margin-top:10px;color:#eac1ed;font:600 11px var(--sans);letter-spacing:.16em}.hero p{max-width:330px;margin:15px 0 0;color:#ead7ed;font-size:12px;line-height:1.85}.hero-badge{position:relative;z-index:2;width:146px;filter:drop-shadow(0 15px 22px #16011d99)}
 .principles{position:relative;z-index:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:20px}.principles div{padding:9px 6px;border:1px solid #e6c76355;border-radius:12px;background:#ffffff0d;text-align:center}.principles b{display:block;color:#f5dd88;font:800 10px var(--ser)}.principles span{display:block;color:#d8bedc;font-size:8px}
@@ -40,8 +172,8 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;opacity:.28;background-
 @media(max-width:520px){.wrap{padding:0 14px}.hero{min-height:245px;grid-template-columns:1fr 108px;padding:25px 17px}.hero h1{font-size:30px}.hero-badge{width:110px}.hero p{font-size:10px}.principles{gap:4px}.principles div{padding:7px 3px}.principles span{font-size:7px}.panel{padding:20px 15px}.guide{grid-template-columns:1fr}.guide article{min-height:0;display:grid;grid-template-columns:35px 70px 1fr;align-items:center}.guide b{margin:0}.form-row{grid-template-columns:120px 1fr}.interpret{grid-template-columns:1fr}.source-reading{font-size:15px}}
 @media(max-width:370px){.hero{grid-template-columns:1fr 84px}.hero-badge{width:86px}.hero h1{font-size:27px}.panel{padding:18px 12px}.form-row{grid-template-columns:1fr}.coins{gap:5px}.result-code b{width:33px;height:33px}.footer b{font-size:16px}}
 /* 桃花神數精品視覺層：使用較高選擇器，避免共用 theme-v3 覆蓋首屏 */
-body.jl-page-taohua{background:radial-gradient(circle at 7% 12%,#c46ae02b 0,transparent 25%),radial-gradient(circle at 92% 34%,#f1cf5e24 0,transparent 26%),url("assets/peach-oracle.svg") 50% 310px/620px auto repeat-y,linear-gradient(180deg,#fff9ff 0,#f4d6f8 55%,#e8c1ef 100%)}
-body.jl-page-taohua .hero{min-height:286px;margin:14px 0 22px;padding:31px 24px;border:1px solid #e4bf58;color:#fff1ff;background:radial-gradient(circle at 16% 16%,#df68ec52 0,transparent 26%),radial-gradient(circle at 83% 28%,#f1cf6850 0,transparent 19%),linear-gradient(103deg,#26022ff2 0 43%,#701080e8 72%,#300238f2),linear-gradient(120deg,#632a82,#e4b8ed) 62% 48%/cover no-repeat;box-shadow:0 20px 42px #3c064b45,inset 0 1px #ffffff42}
+body.jl-page-taohua{background:radial-gradient(circle at 7% 12%,#c46ae02b 0,transparent 25%),radial-gradient(circle at 92% 34%,#f1cf5e24 0,transparent 26%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/peach-oracle.svg") 50% 310px/620px auto repeat-y,linear-gradient(180deg,#fff9ff 0,#f4d6f8 55%,#e8c1ef 100%)}
+body.jl-page-taohua .hero{min-height:286px;margin:14px 0 22px;padding:31px 24px;border:1px solid #e4bf58;color:#fff1ff;background:radial-gradient(circle at 16% 16%,#df68ec52 0,transparent 26%),radial-gradient(circle at 83% 28%,#f1cf6850 0,transparent 19%),linear-gradient(103deg,#26022ff2 0 43%,#701080e8 72%,#300238f2),url("https://jacky95188888.github.io/n7k2-jl9x/hero-bg-v3.webp") 62% 48%/cover no-repeat;box-shadow:0 20px 42px #3c064b45,inset 0 1px #ffffff42}
 body.jl-page-taohua .hero:before{border-color:#f0d47770}
 body.jl-page-taohua .hero:after{content:"✿";display:grid;place-items:center;color:#f5d87d22;font:900 118px var(--ser);border-color:#f2da7a66}
 body.jl-page-taohua .hero .eyebrow{color:#ffe28a;font-weight:900;text-shadow:0 1px 6px #210026}
@@ -51,11 +183,11 @@ body.jl-page-taohua .hero p{color:#f3e6f5;font-weight:600;text-shadow:0 1px 5px 
 body.jl-page-taohua .hero-badge{filter:drop-shadow(0 15px 22px #16011d99) drop-shadow(0 0 14px #f3d57855)}
 body.jl-page-taohua .principles div{border-color:#ebcc6b73;background:linear-gradient(145deg,#ffffff1f,#ffffff09);box-shadow:inset 0 1px #ffffff2e;backdrop-filter:blur(5px)}
 body.jl-page-taohua .principles b{color:#ffe58d;font-weight:900}body.jl-page-taohua .principles span{color:#ead6ed}
-body.jl-page-taohua .panel{border-color:#d6a9df;background:radial-gradient(circle at 100% 0,#eac7f45c 0,transparent 30%),url("assets/peach-oracle.svg") 118% 105%/270px auto no-repeat,linear-gradient(145deg,#fffffff7,#fff5fff2);box-shadow:0 15px 32px #5a0a6c20,inset 0 1px #fff}
+body.jl-page-taohua .panel{border-color:#d6a9df;background:radial-gradient(circle at 100% 0,#eac7f45c 0,transparent 30%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/peach-oracle.svg") 118% 105%/270px auto no-repeat,linear-gradient(145deg,#fffffff7,#fff5fff2);box-shadow:0 15px 32px #5a0a6c20,inset 0 1px #fff}
 body.jl-page-taohua .panel:before{content:"";position:absolute;left:18px;right:18px;top:0;height:2px;background:linear-gradient(90deg,transparent,#deb742,#f6df91,#deb742,transparent)}
-body.jl-page-taohua .panel:nth-of-type(1){background:radial-gradient(circle at 92% 12%,#f5d67b42,transparent 27%),url("assets/peach-oracle.svg") 122% 112%/280px auto no-repeat,linear-gradient(145deg,#fffefd,#fff7ed 47%,#fdf1ff)}
-body.jl-page-taohua .panel:nth-of-type(2){background:radial-gradient(circle at 8% 95%,#ca6bdd26,transparent 28%),url("assets/peach-oracle.svg") 110% 96%/310px auto no-repeat,linear-gradient(145deg,#fff,#f9efff 55%,#fff7ea)}
-body.jl-page-taohua .panel.result{background:radial-gradient(circle at 88% 10%,#f0cf6d36,transparent 26%),url("assets/celestial-orbit.svg") 120% 0/230px auto no-repeat,linear-gradient(145deg,#fff,#fff7e8 52%,#f9eeff)}
+body.jl-page-taohua .panel:nth-of-type(1){background:radial-gradient(circle at 92% 12%,#f5d67b42,transparent 27%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/peach-oracle.svg") 122% 112%/280px auto no-repeat,linear-gradient(145deg,#fffefd,#fff7ed 47%,#fdf1ff)}
+body.jl-page-taohua .panel:nth-of-type(2){background:radial-gradient(circle at 8% 95%,#ca6bdd26,transparent 28%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/peach-oracle.svg") 110% 96%/310px auto no-repeat,linear-gradient(145deg,#fff,#f9efff 55%,#fff7ea)}
+body.jl-page-taohua .panel.result{background:radial-gradient(circle at 88% 10%,#f0cf6d36,transparent 26%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/celestial-orbit.svg") 120% 0/230px auto no-repeat,linear-gradient(145deg,#fff,#fff7e8 52%,#f9eeff)}
 body.jl-page-taohua .guide article{overflow:hidden;min-height:112px;padding:14px 11px;border-color:#dcbde3;background:radial-gradient(circle at 100% 0,#f0d4f56e 0,transparent 42%),linear-gradient(145deg,#fff,#fff7ff);box-shadow:0 6px 14px #5f0d7112,inset 0 1px #fff}
 body.jl-page-taohua .guide article:after{content:"";position:absolute;right:-19px;bottom:-20px;width:55px;height:55px;border:1px solid #dfbd5860;border-radius:50%}
 body.jl-page-taohua .guide em{width:25px;height:25px;display:grid;place-items:center;border:1px solid #d8ad42;border-radius:50%;color:#f3d980;background:#651078;font-size:8px;letter-spacing:.05em}
@@ -72,7 +204,7 @@ body.jl-page-taohua .mode-tabs{border-color:#d9b5e1;background:linear-gradient(1
 body.jl-page-taohua .mode-tabs button{min-height:52px;font-weight:900}body.jl-page-taohua .mode-tabs button.on{background:linear-gradient(135deg,#4c055a,#9220aa 58%,#c838db);box-shadow:0 7px 15px #5f0d7138,inset 0 1px #ffffff55}
 body.jl-page-taohua .coin{position:relative;border-color:#ddb13d;color:#ffe486;background:radial-gradient(circle at 34% 24%,#e85bf1,#86129b 55%,#35033e 78%);box-shadow:inset 0 0 0 5px #ffffff15,inset 0 -8px 16px #28002f55,0 9px 18px #54096742,0 0 0 3px #ddb13d20;font-size:22px}
 body.jl-page-taohua .coin:before{content:"";position:absolute;inset:8px;border:1px solid #f5d9744d;border-radius:50%}
-body.jl-page-taohua .draw-panel{position:relative;padding:15px 12px 12px;border:1px solid #e1c4e7;border-radius:19px;background:radial-gradient(circle at 50% 110%,#f0cd7140,transparent 31%),url("assets/celestial-orbit.svg") 50% 50%/260px auto no-repeat,linear-gradient(145deg,#fff,#fbf0ff);box-shadow:inset 0 1px #fff,0 8px 18px #5c0d6d12}
+body.jl-page-taohua .draw-panel{position:relative;padding:15px 12px 12px;border:1px solid #e1c4e7;border-radius:19px;background:radial-gradient(circle at 50% 110%,#f0cd7140,transparent 31%),url("https://jacky95188888.github.io/n7k2-jl9x/assets/celestial-orbit.svg") 50% 50%/260px auto no-repeat,linear-gradient(145deg,#fff,#fbf0ff);box-shadow:inset 0 1px #fff,0 8px 18px #5c0d6d12}
 body.jl-page-taohua .slot{position:relative;overflow:hidden;min-height:82px;background:linear-gradient(155deg,#fff,#fbecfd)}
 body.jl-page-taohua .slot:before{content:"";position:absolute;inset:auto -18px -25px auto;width:54px;height:54px;border:1px solid #d9ae4260;border-radius:50%}
 body.jl-page-taohua .slot:nth-child(1){border-color:#d9b4df;background:linear-gradient(155deg,#fff,#fff0f6)}
@@ -86,162 +218,23 @@ body.jl-page-taohua .btn.primary{background:linear-gradient(105deg,#4b0559,#8f1a
 body.jl-page-taohua .interpret article:first-child{border-color:#dec78c;background:linear-gradient(145deg,#fffdf4,#fff7dc)}
 body.jl-page-taohua .interpret article:last-child{border-color:#bdd8ce;background:linear-gradient(145deg,#f8fffc,#eaf8f2)}
 body.jl-page-taohua .source-reading{background:radial-gradient(circle at 92% 16%,#e8c55c38,transparent 25%),linear-gradient(145deg,#fff,#fff3df 52%,#fff4ff);box-shadow:inset 0 1px #fff,0 7px 18px #5d0d6e12}
-body.jl-page-taohua .footer{background:radial-gradient(circle at 88% 25%,#d85ce75c,transparent 27%),linear-gradient(105deg,#220229 0,#5d0a6d 58%,#31033a),linear-gradient(120deg,#632a82,#e4b8ed) 72% 55%/cover no-repeat}
+body.jl-page-taohua .footer{background:radial-gradient(circle at 88% 25%,#d85ce75c,transparent 27%),linear-gradient(105deg,#220229 0,#5d0a6d 58%,#31033a),url("https://jacky95188888.github.io/n7k2-jl9x/hero-bg-v3.webp") 72% 55%/cover no-repeat}
 @media(max-width:520px){body.jl-page-taohua .hero{min-height:265px;grid-template-columns:1fr 108px;padding:25px 17px}body.jl-page-taohua .hero h1{font-size:30px}.guide article{min-height:74px!important;grid-template-columns:35px 82px 1fr!important}body.jl-page-taohua .draw-panel{padding:13px 9px 10px}body.jl-page-taohua .slot{min-height:78px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.coin:active{transform:none}}
-
-/* FINAL ART DIRECTION — 桃花神數・胭脂金箋 */
-body.jl-page-taohua{--ink:#50333b;--dim:#876e75;--line:#ead5d7;background:radial-gradient(ellipse at 8% 7%,rgba(219,151,169,.22),transparent 29%),radial-gradient(ellipse at 93% 35%,rgba(211,178,112,.17),transparent 27%),url("assets/peach-oracle.svg") 50% 300px/560px auto repeat-y,linear-gradient(180deg,#fffaf8 0%,#f8e9e9 48%,#f2e0df 100%);color:#50333b}
-body.jl-page-taohua .wrap{max-width:680px;padding-left:20px;padding-right:20px}
-body.jl-page-taohua .hero{min-height:330px;margin:20px 0 25px;padding:36px 30px 25px;grid-template-columns:minmax(0,1fr) 142px;gap:0 12px;border:1px solid #d7b779;border-radius:28px;background:radial-gradient(circle at 83% 18%,rgba(245,216,164,.24),transparent 25%),radial-gradient(circle at 15% 100%,rgba(201,113,139,.22),transparent 38%),linear-gradient(115deg,rgba(48,20,32,.97),rgba(104,43,63,.95) 58%,rgba(64,28,43,.97)),linear-gradient(120deg,#632a82,#e4b8ed) center/cover;box-shadow:0 24px 48px rgba(73,34,47,.22),inset 0 1px rgba(255,255,255,.28)}
-body.jl-page-taohua .hero:before{inset:10px;border:1px solid rgba(239,211,157,.4);border-radius:19px}
-body.jl-page-taohua .hero:after{content:"桃";right:-32px;top:-68px;width:210px;height:210px;display:grid;place-items:center;border:1px solid rgba(241,215,164,.22);color:rgba(244,220,174,.12);font:900 104px var(--ser);box-shadow:0 0 0 17px rgba(244,220,174,.035),0 0 0 39px rgba(244,220,174,.025)}
-body.jl-page-taohua .hero .eyebrow{font-size:10px;letter-spacing:.28em;color:#e7c98b}
-body.jl-page-taohua .hero h1{font-size:42px;letter-spacing:.18em;line-height:1.2}
-body.jl-page-taohua .hero h1 small{margin-top:12px;font-size:11px;letter-spacing:.2em;color:#e8c9ce}
-body.jl-page-taohua .hero p{font-size:12px;line-height:2;color:#f0e0df;max-width:360px}
-body.jl-page-taohua .hero-badge{width:136px;filter:drop-shadow(0 15px 24px rgba(10,0,5,.48)) drop-shadow(0 0 12px rgba(231,195,126,.22))}
-body.jl-page-taohua .principles{gap:9px;margin-top:25px}
-body.jl-page-taohua .principles div{padding:11px 8px;border:1px solid rgba(232,202,145,.38);border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035))}
-body.jl-page-taohua .principles b{font-size:11px;color:#f0d7a1}
-body.jl-page-taohua .principles span{font-size:9px;color:#e4cbd0}
-body.jl-page-taohua .panel{margin:20px 0;padding:25px 24px;border:1px solid #e5cfd0;border-radius:23px;background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(255,248,246,.95));box-shadow:0 13px 30px rgba(94,48,59,.085),inset 0 1px #fff}
-body.jl-page-taohua .panel:before{left:24px;right:24px;background:linear-gradient(90deg,transparent,#c7a46b,#f0dcae,#c7a46b,transparent)}
-body.jl-page-taohua .panel:after{border-color:rgba(197,157,102,.2)}
-body.jl-page-taohua .section-head{margin-bottom:20px}
-body.jl-page-taohua .section-head i{width:46px;height:46px;flex-basis:46px;border-color:#d9bb80;color:#f7e8c9;background:radial-gradient(circle at 35% 25%,#bd7888,#78394f 68%,#482334);box-shadow:inset 0 0 0 4px #ffffff20,0 7px 16px rgba(85,39,54,.18)}
-body.jl-page-taohua .section-head small{font-size:9px;letter-spacing:.2em;color:#b18a50}
-body.jl-page-taohua .section-head h2{font-size:21px;letter-spacing:.12em;color:#71394e}
-body.jl-page-taohua .guide{gap:10px}
-body.jl-page-taohua .guide article{min-height:125px;padding:15px 13px;border:1px solid #ead8d8;border-radius:16px;background:linear-gradient(145deg,#fff,#fff5f4);box-shadow:0 7px 17px rgba(92,50,60,.055)}
-body.jl-page-taohua .guide em{width:27px;height:27px;border:1px solid #d8bb80;color:#f7e9c9;background:#7e4055;font-size:9px}
-body.jl-page-taohua .guide b{margin:9px 0 5px;font-size:13px;color:#753b50}
-body.jl-page-taohua .guide p{font-size:10px;line-height:1.75;color:#826d72}
-body.jl-page-taohua .notice{border-left-color:#c5a16a;color:#80656c;background:linear-gradient(100deg,#fff6e5,#fffaf4);font-size:10px}
-body.jl-page-taohua .form-row{gap:14px}
-body.jl-page-taohua .field label{font-size:11px;font-weight:800;color:#795b65}
-body.jl-page-taohua .field select,body.jl-page-taohua .field input{height:50px;border:1px solid #e4cdd0;border-radius:13px;color:#573c45;background:#fffdfc;box-shadow:inset 0 2px 6px rgba(84,48,57,.035)}
-body.jl-page-taohua .mode-tabs{padding:5px;border:1px solid #ead5d8;border-radius:15px;background:#f9eeee}
-body.jl-page-taohua .mode-tabs button{min-height:52px;border-radius:11px;color:#815d68;font-size:12px}
-body.jl-page-taohua .mode-tabs button.on{color:#fff;background:linear-gradient(135deg,#673146,#9c526b 70%,#bd7a88);box-shadow:0 7px 16px rgba(103,49,70,.2)}
-body.jl-page-taohua .draw-panel{padding:18px 15px 15px;border:1px solid #ead5d8;border-radius:19px;background:radial-gradient(circle at 50% 110%,rgba(220,189,133,.19),transparent 35%),linear-gradient(145deg,#fff,#fff7f7);box-shadow:inset 0 1px #fff,0 8px 18px rgba(91,46,60,.055)}
-body.jl-page-taohua .slot{min-height:82px;border:1px solid #ead5d8;border-radius:15px;color:#aa9299;background:linear-gradient(155deg,#fff,#fbf0f2);font-size:26px}
-body.jl-page-taohua .slot.filled{border-color:#d4b477;color:#faedce;background:radial-gradient(circle at 35% 25%,#c27c91,#824058 68%,#4a2535);box-shadow:inset 0 0 0 4px #ffffff19,0 8px 17px rgba(82,38,54,.2)}
-body.jl-page-taohua .coin{border:2px solid #d6b575;color:#f8e8c4;background:radial-gradient(circle at 35% 24%,#d28b9d,#91475f 58%,#4b2636 82%);box-shadow:inset 0 0 0 5px #ffffff19,inset 0 -8px 16px #280d1855,0 9px 18px rgba(84,38,56,.2)}
-body.jl-page-taohua .btn{min-height:50px;border:1px solid #c9a66c;border-radius:999px;color:#fff;background:linear-gradient(135deg,#71374d,#a6536d);box-shadow:0 8px 18px rgba(104,49,69,.2),inset 0 1px #ffffff40;font-size:13px}
-body.jl-page-taohua .btn.primary{background:linear-gradient(110deg,#5e293e,#93465e 58%,#bd7888);box-shadow:0 10px 22px rgba(103,49,70,.25),inset 0 1px #ffffff4a}
-body.jl-page-taohua .btn.ghost{border-color:#e5cfd2;color:#784254;background:#fffdfc;box-shadow:0 4px 12px rgba(103,49,70,.06)}
-body.jl-page-taohua .random-stage{padding:26px 18px;border:1px solid #ead5d8;border-radius:18px;background:radial-gradient(circle at 50% 0,rgba(228,196,144,.22),transparent 42%),linear-gradient(145deg,#fff,#fff6f5)}
-body.jl-page-taohua .result{border-color:#d9c49b;background:radial-gradient(circle at 95% 0,rgba(226,195,137,.18),transparent 30%),linear-gradient(145deg,#fff,#fff8ee)}
-body.jl-page-taohua .result-code b{border-color:#d7b575;color:#f8e8c4;background:linear-gradient(145deg,#71374d,#a6536d)}
-body.jl-page-taohua .level{border-color:#d7bf8e;color:#744255;background:#fff8e8}
-body.jl-page-taohua .result h2{font-size:27px;color:#71374d}
-body.jl-page-taohua .source-reading{border-color:#e4d0c6;color:#5d4246;background:linear-gradient(145deg,#fff,#fff5e9);box-shadow:inset 0 1px #fff,0 7px 18px rgba(104,49,69,.06)}
-body.jl-page-taohua .source-reading:before{border-color:#d5b477;color:#f8e8c4;background:#71374d}
-body.jl-page-taohua .interpret article{border-color:#ead5d8;background:linear-gradient(145deg,#fff,#fff5f5)}
-body.jl-page-taohua .interpret b{color:#71374d}
-body.jl-page-taohua .tags span{border-color:#e7d2d4;color:#784254;background:#fffdfc}
-body.jl-page-taohua .footer{padding:28px 78px 26px 24px;border-color:#d7bb85;background:radial-gradient(circle at 85% 25%,rgba(209,139,155,.25),transparent 28%),linear-gradient(110deg,#321c28,#71374d 62%,#492638);box-shadow:0 15px 32px rgba(69,34,48,.18)}
-body.jl-page-taohua .footer b{font-size:20px;color:#f2dcae}
-body.jl-page-taohua .footer p{font-size:10px;color:#ead9dc}
-@media(max-width:520px){body.jl-page-taohua .wrap{padding-left:14px;padding-right:14px}body.jl-page-taohua .hero{min-height:285px;grid-template-columns:minmax(0,1fr) 100px;padding:27px 17px 20px;border-radius:23px}body.jl-page-taohua .hero h1{font-size:30px;letter-spacing:.13em}body.jl-page-taohua .hero h1 small{font-size:9px;letter-spacing:.12em}body.jl-page-taohua .hero p{font-size:10px;line-height:1.8}body.jl-page-taohua .hero-badge{width:96px}body.jl-page-taohua .principles{gap:5px;margin-top:20px}body.jl-page-taohua .principles div{padding:9px 4px}body.jl-page-taohua .principles b{font-size:9px}body.jl-page-taohua .principles span{font-size:7px}body.jl-page-taohua .panel{padding:20px 15px;border-radius:20px}body.jl-page-taohua .guide{grid-template-columns:1fr}body.jl-page-taohua .guide article{min-height:70px;display:grid;grid-template-columns:34px 76px 1fr;align-items:center;gap:4px}body.jl-page-taohua .guide b{margin:0}body.jl-page-taohua .guide p{font-size:9px}body.jl-page-taohua .form-row{grid-template-columns:1fr;gap:10px}body.jl-page-taohua .field select,body.jl-page-taohua .field input{height:48px}body.jl-page-taohua .draw-panel{padding:13px 9px 10px}body.jl-page-taohua .slot{min-height:74px}body.jl-page-taohua .coin{font-size:20px}body.jl-page-taohua .result h2{font-size:24px}}
-@media(max-width:370px){body.jl-page-taohua .hero{grid-template-columns:minmax(0,1fr) 78px;padding:23px 13px 18px}body.jl-page-taohua .hero-badge{width:76px}body.jl-page-taohua .hero h1{font-size:26px}body.jl-page-taohua .principles span{font-size:6px}body.jl-page-taohua .panel{padding:18px 12px}}
-
 </style>
-
-
-
-
-
-
-<style id="standalone-brand-refresh">
-:root{--brand-purple:#6c2387;--brand-gold:#c79b3b}
-body{background:linear-gradient(180deg,#fffaff 0%,#fff3fb 42%,#fffaf5 100%)!important}
-.brand-banner{width:min(100%,1000px);margin:14px auto 24px;overflow:hidden;border-radius:22px;background:#fff;box-shadow:0 14px 42px rgba(105,40,116,.15);border:1px solid #edd8e7}
-.brand-photo{width:100%;background:#fff2fa;line-height:0}.brand-photo img{display:block;width:100%;height:auto;object-fit:contain;aspect-ratio:1672/941}
-.brand-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 20px;background:linear-gradient(110deg,#5c147c,#a348a6);color:#fff}
-.brand-caption strong{font:800 21px/1.4 "Noto Serif TC","Songti TC",serif;letter-spacing:.14em}.brand-caption span{color:#ffdf9e;font-size:12px;white-space:nowrap}
-@media(max-width:600px){.brand-photo img{width:100%;height:auto;object-fit:contain}.brand-banner{margin:10px auto 18px;border-radius:15px}.brand-caption{padding:12px}.brand-caption strong{font-size:17px}.brand-caption span{font-size:10px}}
-</style><style id="taohua-master-atelier-v5">
-/* Final design authority: editorial jewel-toned oracle. All legacy text shadows removed. */
-html{background:#faf7f4}
-body.jl-page-taohua{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif!important;background:linear-gradient(180deg,#faf5f5 0%,#fffdfa 38%,#f8f1f8 100%)!important;color:#39273f!important}
-body.jl-page-taohua .wrap{width:min(100%,760px)!important;padding:0 18px 48px!important}
-body.jl-page-taohua .wrap *{text-shadow:none!important}
-body.jl-page-taohua .brand-banner{max-width:1000px!important;border-radius:0 0 16px 16px!important}
-body.jl-page-taohua .brand-caption{background:#55235f!important;padding:13px 20px!important;border-top:3px solid #d8b46f!important}
-body.jl-page-taohua .brand-caption strong{font-size:19px!important;letter-spacing:.12em!important}
-body.jl-page-taohua .brand-caption span{color:#e6c997!important;font-size:11px!important}
-body.jl-page-taohua .hero{isolation:isolate;display:grid!important;grid-template-columns:minmax(0,1fr) 76px!important;min-height:0!important;margin:28px 0 28px!important;padding:34px 28px 26px!important;gap:14px!important;overflow:hidden!important;border:1px solid #d7b976!important;border-radius:25px!important;background:radial-gradient(circle at 90% 8%,rgba(223,183,117,.12),transparent 37%),linear-gradient(130deg,#35173f 0%,#572460 58%,#7a3a7e 100%)!important;box-shadow:0 18px 34px rgba(68,28,74,.20)!important}
-body.jl-page-taohua .hero:before{inset:9px!important;border:1px solid rgba(236,204,147,.42)!important;border-radius:17px!important}
-body.jl-page-taohua .hero:after{opacity:.15!important}
-body.jl-page-taohua .hero-copy{max-width:none!important}
-body.jl-page-taohua .hero .eyebrow{color:#e7c886!important;font:700 10px/1.5 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif!important;letter-spacing:.14em!important}
-body.jl-page-taohua .hero h1{font:800 clamp(30px,7vw,44px)/1.25 "Noto Serif TC","Songti TC",serif!important;color:#fff8f2!important;letter-spacing:.14em!important;margin:15px 0 0!important}
-body.jl-page-taohua .hero h1 small{display:block!important;margin-top:11px!important;color:#f0d4a0!important;font:600 13px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif!important;letter-spacing:.12em!important}
-body.jl-page-taohua .hero p{font-size:14px!important;line-height:2!important;color:#f6eaf5!important;margin:19px 0 0!important;max-width:470px!important}
-body.jl-page-taohua .hero-badge{position:relative!important;inset:auto!important;width:76px!important;align-self:start!important;margin-top:20px!important;filter:drop-shadow(0 8px 13px rgba(18,3,24,.35))!important}
-body.jl-page-taohua .principles{grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;margin-top:20px!important}
-body.jl-page-taohua .principles div{padding:14px 7px!important;background:rgba(255,255,255,.09)!important;border:1px solid rgba(235,206,150,.35)!important;border-radius:13px!important;box-shadow:none!important}
-body.jl-page-taohua .principles b{color:#ffe3a6!important;font-size:12px!important;line-height:1.6!important}
-body.jl-page-taohua .principles span{color:#f4e3ee!important;font-size:10px!important;line-height:1.6!important}
-body.jl-page-taohua .panel{margin:22px 0!important;padding:28px 25px!important;border:1px solid #e8dfe6!important;border-radius:22px!important;background:#fffefc!important;box-shadow:0 9px 26px rgba(72,39,74,.07)!important}
-body.jl-page-taohua .panel:after{display:none!important}
-body.jl-page-taohua .section-head{gap:14px!important;margin-bottom:24px!important}
-body.jl-page-taohua .section-head i{width:48px!important;height:48px!important;flex:0 0 48px!important;background:linear-gradient(140deg,#60236c,#8b4b91)!important;border:1px solid #d8b67c!important;color:#fce9c3!important;font:700 20px/1.2 "Songti TC",serif!important;box-shadow:0 6px 13px rgba(82,37,93,.16)!important}
-body.jl-page-taohua .section-head small{font-size:10px!important;letter-spacing:.17em!important;color:#b48d54!important}
-body.jl-page-taohua .section-head h2{font-size:25px!important;line-height:1.35!important;color:#51265d!important;letter-spacing:.08em!important}
-body.jl-page-taohua .guide{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:11px!important}
-body.jl-page-taohua .guide article{display:block!important;min-height:160px!important;padding:20px 15px!important;background:linear-gradient(155deg,#fff,#faf3f8)!important;border:1px solid #e9dbe7!important;border-radius:16px!important}
-body.jl-page-taohua .guide em{display:inline-grid!important;place-items:center!important;width:34px!important;height:34px!important;background:#f3e8f2!important;border-radius:50%!important;color:#8b4c88!important;font-size:12px!important;font-style:normal!important}
-body.jl-page-taohua .guide b{display:block!important;margin:14px 0 7px!important;font-size:16px!important;color:#5b2b65!important}
-body.jl-page-taohua .guide p{font-size:12px!important;line-height:1.8!important;color:#6c626c!important}
-body.jl-page-taohua .notice{margin-top:18px!important;padding:15px 16px!important;background:#fcf5e9!important;border-left:3px solid #c9a76e!important;border-radius:0 12px 12px 0!important;font-size:12px!important;color:#6b5b5d!important;line-height:1.9!important}
-body.jl-page-taohua .field label{font-size:13px!important;font-weight:700!important;color:#5a4261!important}
-body.jl-page-taohua .field input,body.jl-page-taohua .field select{min-height:52px!important;border:1px solid #ddd0df!important;border-radius:12px!important;font-size:16px!important;background:#fff!important;color:#422b48!important}
-body.jl-page-taohua .mode-tabs{padding:5px!important;background:#f5edf5!important;border-color:#e8d9e7!important;border-radius:14px!important}
-body.jl-page-taohua .mode-tabs button{min-height:52px!important;font-size:14px!important}
-body.jl-page-taohua .mode-tabs button.on{background:#642b71!important;color:#fff!important;box-shadow:0 5px 12px rgba(91,35,99,.17)!important}
-body.jl-page-taohua .slot{border-radius:14px!important;background:#fbf8fa!important;border-color:#e8dbe8!important}
-body.jl-page-taohua .slot.filled{background:linear-gradient(145deg,#6b2c78,#9d5ba3)!important;color:#fff3d7!important;border-color:#c9a46b!important}
-body.jl-page-taohua .coin{background:radial-gradient(circle at 30% 22%,#a45aaf,#672879 70%,#461a56)!important;border:2px solid #d3b16d!important;box-shadow:0 8px 18px rgba(93,42,108,.19)!important;font-size:23px!important}
-body.jl-page-taohua .btn{background:linear-gradient(120deg,#60266e,#8a4294)!important;border:1px solid #bd995d!important;color:#fff!important;font-size:14px!important;min-height:52px!important;box-shadow:0 6px 15px rgba(92,38,103,.15)!important}
-body.jl-page-taohua .btn.ghost{background:#fff!important;border-color:#e2d4e2!important;color:#633b6b!important}
-body.jl-page-taohua .result{background:linear-gradient(160deg,#fffdf9,#fbf3fa)!important}
-body.jl-page-taohua .source-reading,body.jl-page-taohua .interpret article{border-radius:15px!important}
-body.jl-page-taohua .footer{padding:25px 20px!important;margin:30px 0!important;border:1px solid #d5b982!important;border-radius:18px!important;background:linear-gradient(125deg,#41204d,#6c3576)!important;color:#fff!important}
-body.jl-page-taohua .footer b{color:#f2d9a3!important}
-body.jl-page-taohua .footer p{color:#f2e6f0!important}
-@media(max-width:540px){
-body.jl-page-taohua .wrap{padding:0 15px 38px!important}
-body.jl-page-taohua .hero{grid-template-columns:minmax(0,1fr) 64px!important;padding:28px 19px 21px!important;margin:20px 0 24px!important}
-body.jl-page-taohua .hero h1{font-size:33px!important}
-body.jl-page-taohua .hero h1 small{font-size:12px!important}
-body.jl-page-taohua .hero p{font-size:13px!important}
-body.jl-page-taohua .hero-badge{width:64px!important;margin-top:17px!important}
-body.jl-page-taohua .principles{gap:7px!important;margin-top:14px!important}
-body.jl-page-taohua .principles div{padding:11px 4px!important}
-body.jl-page-taohua .principles b{font-size:11px!important}
-body.jl-page-taohua .principles span{font-size:9px!important}
-body.jl-page-taohua .panel{padding:23px 18px!important}
-body.jl-page-taohua .guide{grid-template-columns:1fr!important}
-body.jl-page-taohua .guide article{display:grid!important;grid-template-columns:38px 86px minmax(0,1fr)!important;align-items:center!important;gap:9px!important;min-height:83px!important;padding:13px 12px!important}
-body.jl-page-taohua .guide b{margin:0!important;font-size:14px!important}
-body.jl-page-taohua .guide p{font-size:12px!important}
-}
-@media(max-width:370px){body.jl-page-taohua .hero{grid-template-columns:minmax(0,1fr) 52px!important;padding:23px 15px!important}body.jl-page-taohua .hero h1{font-size:29px!important}body.jl-page-taohua .hero-badge{width:52px!important}body.jl-page-taohua .principles span{font-size:8px!important}}
-</style><style id="taohua-v6-fixes">body.jl-page-taohua .design-version{margin:16px 2px -10px;text-align:right;font-size:10px;letter-spacing:.18em;color:#947e91}body.jl-page-taohua .hero{background:linear-gradient(135deg,#32143d,#56255f 60%,#713579)!important}body.jl-page-taohua .hero h1,body.jl-page-taohua .hero p,body.jl-page-taohua .hero h1 small,body.jl-page-taohua .hero .eyebrow{text-shadow:none!important}body.jl-page-taohua .hero .principles{position:relative!important;z-index:2!important}body.jl-page-taohua .hero .principles div{backdrop-filter:none!important}body.jl-page-taohua .panel .guide article,body.jl-page-taohua .panel .guide b,body.jl-page-taohua .panel .guide p{text-shadow:none!important}</style><style id="taohua-official-line-style">.taohua-official-line{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;margin:22px 0 0;padding:12px 16px;border:1px solid #087a37;border-radius:16px;background:#087a37;color:#fff;text-align:center;text-decoration:none;font-size:16px;font-weight:700;line-height:1.4}.taohua-official-line small{font-size:12px;color:#fff;font-weight:500}.taohua-official-line:focus-visible{outline:3px solid #55235f;outline-offset:3px}</style></head>
-<body class="jl-page jl-page-taohua"><section class="brand-banner" aria-label="東方紫易經文化傳播形象橫幅"><div class="brand-photo"><img src="./IMG_3061.jpeg" alt="東方紫易經文化傳播形象橫幅" width="1672" height="941" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/jacky95188888/taohua-shenshu/main/IMG_3061.jpeg'"></div><div class="brand-caption"><strong>桃花神數</strong><span>獨立命理服務</span></div></section>
-<main class="wrap" data-design-version="atelier-v6-20261218"><p class="design-version" aria-label="網站設計版本">桃花神數 · ATELIER V6</p>
+<meta name="description" content="桃花神數獨立問事取數工具，四次取數對照256組教材原判。">
+</head>
+<body class="jl-page jl-page-taohua">
+<main class="wrap">
   
 
   <header class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">PEACH BLOSSOM ORACLE · 桃花神數</p>
-      <h1>桃花神數<small>一念為問 · 四序成卦</small></h1>
-      <p>靜心凝神，專注一事。依序取四次數字，循 256 組原判，讀懂當下的訊息與提醒。</p>
+      <p class="eyebrow">筠玲易數 · 問事取數</p>
+      <h1>桃花神數<small>四枚玉錢 · 四次取數 · 一事一問</small></h1>
+      <p>靜心想著同一件事，依序記下四次取到的數字，對照 256 組教材原判，整理目前局勢與下一步提醒。</p>
     </div>
-    <img class="hero-badge" src="badge-taohua-v1.svg" alt="桃花神數紫金徽章">
+    <img class="hero-badge" src="./badge-taohua-v1.svg" alt="桃花神數紫金徽章">
     <div class="principles" aria-label="起數原則">
       <div><b>一事一問</b><span>問題保持單一明確</span></div>
       <div><b>首卦為主</b><span>同一件事避免頻測</span></div>
@@ -283,7 +276,7 @@ body.jl-page-taohua .guide p{font-size:12px!important}
 
     <div class="draw-panel" id="online-panel" hidden>
       <div class="random-stage">
-        <img src="badge-taohua-v1.svg" alt="四枚桃花神數玉錢">
+        <img src="./badge-taohua-v1.svg" alt="四枚桃花神數玉錢">
         <p>先在心中默念問題。準備好後按一次按鈕，系統會在本機完成四次取數並立即對照教材。</p>
         <button class="btn" type="button" id="draw-online">誠心取數 · 查看解讀</button>
       </div>
@@ -304,8 +297,7 @@ body.jl-page-taohua .guide p{font-size:12px!important}
     <div class="source-note">本頁依老師提供的《桃花女隔夜神算》教材建立。傳統術數用語供自我整理與文化參考，不代表確定事件；涉及醫療、法律、投資或人身安全時，請另詢合格專業人士。</div>
   </section>
 
-  <a class="taohua-official-line" href="https://line.me/ti/p/@804kmmmy"><span>加入官方 LINE 諮詢</span><small>LINE ID：@804kmmmy</small></a>
-  <footer class="footer"><b>一念起數 · 四序成文</b><p>桃花神數獨立服務<br>所有取數與查表皆在本機完成。</p></footer>
+  <footer class="footer"><b>一念起數 · 四序成文</b><p>筠玲（紫鹿）數字命理研究中心<br>所有取數與查表皆在本機完成。</p></footer>
 </main>
 
 <script src="traditional-zh.js?v=traditional-v1"></script>
@@ -384,7 +376,7 @@ body.jl-page-taohua .guide p{font-size:12px!important}
   function shareResult(){
     var code=digits.join('')||new URLSearchParams(location.search).get('code')||'';
     if(!code||!data[code])return;
-    var text='桃花神數｜桃花神數 '+code+'\n'+data[code]+'\n'+location.origin+location.pathname+'?code='+code;
+    var text='筠玲易數｜桃花神數 '+code+'\n'+data[code]+'\n'+location.origin+location.pathname+'?code='+code;
     if(navigator.share){navigator.share({title:'桃花神數 '+code,text:text}).catch(function(){});return;}
     if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){alert('結果已複製。');});return;}
     window.prompt('複製以下內容',text);
